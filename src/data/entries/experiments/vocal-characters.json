@@ -1,0 +1,53 @@
+{
+  "id": "vocal-characters",
+  "title": "Vocal character library",
+  "category": "experiments",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "Twenty vocal characters for the EP-2350, each a four-preset pack with its own performance guide.",
+  "fullDescription": [
+    "The vocal character library holds twenty characters for the FX Mic. Each is a four-preset pack with a performance guide and an install option, so the voice becomes something to play, not only to process."
+  ],
+  "details": [
+    {
+      "label": "Tools",
+      "text": "EP-2350"
+    }
+  ],
+  "tags": [
+    "ep-2350",
+    "voice",
+    "characters",
+    "performance"
+  ],
+  "relationships": [
+    {
+      "id": "ep-2350",
+      "type": "runs-on",
+      "note": "Character packs for the EP-2350."
+    },
+    {
+      "id": "fx-mic-hub",
+      "type": "documented-in",
+      "note": "Lives on the FX Mic Hub."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Workshop",
+      "url": "/workshop/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Browse the characters",
+      "url": "https://fx.noladrift.com/characters.html"
+    }
+  ],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "fx.noladrift.com (EP-2350 FX Mic Hub), read 2026-12-10",
+    "noladrift.com/workshop/ (The Workshop), read 2026-12-10"
+  ]
+}

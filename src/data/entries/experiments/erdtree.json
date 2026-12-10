@@ -1,0 +1,71 @@
+{
+  "id": "erdtree",
+  "title": "Project Erdtree",
+  "category": "experiments",
+  "status": "in-progress",
+  "featured": false,
+  "shortDescription": "A small Elden Ring-inspired orchestral engine for the OP-1, with choir, strings and brass.",
+  "fullDescription": [
+    "Project Erdtree asks how much of an orchestra can fit in a small machine. It is an Elden Ring-inspired engine with choir, strings and brass.",
+    "The Hundekraft build (v0.5) runs on an OP-1. A second build for Opus 2 (0.6.1) exists but has not yet been confirmed on a device."
+  ],
+  "details": [
+    {
+      "label": "Explored",
+      "text": "Choir, strings and brass inside a tiny synth"
+    },
+    {
+      "label": "Tools",
+      "text": "Original OP-1 with Hundekraft; Opus 2"
+    },
+    {
+      "label": "License",
+      "text": "GPL-3.0-or-later"
+    }
+  ],
+  "tags": [
+    "op-1 engine",
+    "orchestral",
+    "choir",
+    "fan work"
+  ],
+  "relationships": [
+    {
+      "id": "op-1",
+      "type": "runs-on",
+      "note": "The Hundekraft build runs on an OP-1."
+    },
+    {
+      "id": "hundekraft",
+      "type": "requires",
+      "note": "One of its two builds targets Hundekraft."
+    },
+    {
+      "id": "opus-2",
+      "type": "requires",
+      "note": "Its second build targets Opus 2, not yet confirmed on a device."
+    },
+    {
+      "id": "small-machines",
+      "type": "expresses",
+      "note": "An orchestra squeezed into the limits of a small machine."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Workshop",
+      "url": "/workshop/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Source on GitHub",
+      "url": "https://github.com/SammiBabe666/Project_Erdtree"
+    }
+  ],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/workshop/ (The Workshop), read 2026-12-10"
+  ]
+}

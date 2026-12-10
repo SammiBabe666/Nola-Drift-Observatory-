@@ -1,0 +1,12 @@
+[
+  { "id": "runs-on",          "label": "runs on",                "inverse": "hosts" },
+  { "id": "requires",         "label": "requires",               "inverse": "makes possible" },
+  { "id": "modded-with",      "label": "is opened up by",        "inverse": "opens up" },
+  { "id": "built-with",       "label": "is built with",          "inverse": "is used to build" },
+  { "id": "records",          "label": "records",                "inverse": "is recorded by" },
+  { "id": "documents",        "label": "documents",              "inverse": "is documented by" },
+  { "id": "documented-in",    "label": "is documented in",       "inverse": "documents" },
+  { "id": "contains",         "label": "holds",                  "inverse": "is part of" },
+  { "id": "expresses",        "label": "embodies",               "inverse": "is embodied by" },
+  { "id": "shares-technique", "label": "shares a thread with",   "inverse": "shares a thread with" }
+]

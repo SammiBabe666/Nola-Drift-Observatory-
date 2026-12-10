@@ -1,0 +1,39 @@
+{
+  "id": "known-unusual-unknown",
+  "title": "The Known, the Unusual, the Unknown",
+  "category": "ideas",
+  "status": "published",
+  "featured": true,
+  "shortDescription": "The Observatory’s three ways of looking. Imagination is welcome, but it never passes as fact.",
+  "fullDescription": [
+    "The Field Guide describes the Observatory as the investigative territory of the Drift: where the Altar is about making, the Observatory is about discovering.",
+    "It names three methods of observation: the Known (what can be verified), the Unusual (what is overlooked or strange) and the Unknown (open questions that invite speculation). Imagination is valued, but it must not pass as fact.",
+    "This map follows that rule. Every entry and every thread here is grounded in something documented."
+  ],
+  "details": [],
+  "tags": [
+    "observatory",
+    "method",
+    "curiosity",
+    "field guide"
+  ],
+  "relationships": [
+    {
+      "id": "field-guide",
+      "type": "documented-in",
+      "note": "Defined in chapter VI of the Field Guide."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "Field Guide · VI. The Observatory",
+      "url": "/field-guide/#the-observatory"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/field-guide/ (The Nola Drift Field Guide, chapter VI), read 2026-12-10"
+  ]
+}

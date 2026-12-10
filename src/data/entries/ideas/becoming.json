@@ -1,0 +1,47 @@
+{
+  "id": "becoming",
+  "title": "Becoming",
+  "category": "ideas",
+  "status": "published",
+  "featured": true,
+  "shortDescription": "Your transformation belongs to you. Music for the parts of ourselves still learning how to become.",
+  "fullDescription": [
+    "Becoming runs through everything. The Low Way says to become without permission, owing no one a recognizable or convenient self, and to seek without possessing.",
+    "The Artist door describes the music the same way, as music for the parts of ourselves still learning how to become, and the Archive calls itself a record of becoming."
+  ],
+  "details": [],
+  "tags": [
+    "the low way",
+    "transformation",
+    "identity"
+  ],
+  "relationships": [
+    {
+      "id": "creative-identity",
+      "type": "shares-technique",
+      "note": "Becoming without permission is also how the artist describes Nola Drift."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Low Way",
+      "url": "/the-low-way/"
+    },
+    {
+      "label": "The Artist",
+      "url": "/artist/"
+    },
+    {
+      "label": "The Archive",
+      "url": "/archive/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/the-low-way/ (The Low Way), read 2026-12-10",
+    "noladrift.com (the two-door home page), read 2026-12-10",
+    "noladrift.com/drift/ (The Drift landing page), read 2026-12-10"
+  ]
+}

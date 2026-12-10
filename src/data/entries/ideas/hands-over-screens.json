@@ -1,0 +1,30 @@
+{
+  "id": "hands-over-screens",
+  "title": "Hands over screens",
+  "category": "ideas",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "Physical controls and touch matter more than screens and timelines.",
+  "fullDescription": [
+    "Across the Altar the same preference returns: physical controls and touch over screens and timelines. Pieces take shape on knobs, keys and faders rather than inside a computer."
+  ],
+  "details": [],
+  "tags": [
+    "altar",
+    "touch",
+    "hardware"
+  ],
+  "relationships": [],
+  "websiteLinks": [
+    {
+      "label": "The Altar",
+      "url": "/altar/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/altar/ (The Altar), read 2026-12-10"
+  ]
+}

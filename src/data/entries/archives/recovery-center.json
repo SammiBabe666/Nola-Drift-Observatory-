@@ -1,0 +1,48 @@
+{
+  "id": "recovery-center",
+  "title": "Recovery & Safety Center",
+  "category": "archives",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "Backups, a config checker, a drive inspector, restore and a recovery wizard. Experiment boldly, back up first.",
+  "fullDescription": [
+    "Experimenting with an instrument’s files carries risk. The Recovery & Safety Center gathers backups, a config.json checker, a drive inspector, restore steps and a recovery start-up wizard in one place."
+  ],
+  "details": [],
+  "tags": [
+    "ep-2350",
+    "backup",
+    "recovery",
+    "guides"
+  ],
+  "relationships": [
+    {
+      "id": "ep-2350",
+      "type": "documents",
+      "note": "Recovery and safety for the EP-2350."
+    },
+    {
+      "id": "feedback-rule",
+      "type": "shares-technique",
+      "note": "Both exist to keep experimentation safe for the instrument and the player."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Workshop",
+      "url": "/workshop/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Open the Recovery Center",
+      "url": "https://fx.noladrift.com/recovery.html"
+    }
+  ],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "fx.noladrift.com (EP-2350 FX Mic Hub), read 2026-12-10",
+    "Stated directly by Nola Drift (project owner) in working sessions, 2026"
+  ]
+}

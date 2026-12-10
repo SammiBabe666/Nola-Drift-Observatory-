@@ -1,0 +1,51 @@
+{
+  "id": "roland-p6",
+  "title": "Roland P-6",
+  "category": "instruments",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "The unraveller. A granular sampler that chops, stretches and replays fragments until recordings become slow, shimmering texture.",
+  "fullDescription": [
+    "The P-6 captures sound and then takes it apart. It chops, stretches and replays fragments, and its granular engine can turn an ordinary recording into slow, shimmering texture."
+  ],
+  "details": [
+    {
+      "label": "Kind",
+      "text": "Granular sampler"
+    },
+    {
+      "label": "Role",
+      "text": "Capturing and manipulating sound"
+    }
+  ],
+  "tags": [
+    "roland",
+    "granular",
+    "sampler",
+    "texture"
+  ],
+  "relationships": [
+    {
+      "id": "small-machines",
+      "type": "expresses",
+      "note": "One of the small, limited machines on the Altar."
+    },
+    {
+      "id": "begin-anywhere",
+      "type": "expresses",
+      "note": "A machine built for starting from a strange sound rather than a song."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Altar",
+      "url": "/altar/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/altar/ (The Altar), read 2026-12-10"
+  ]
+}

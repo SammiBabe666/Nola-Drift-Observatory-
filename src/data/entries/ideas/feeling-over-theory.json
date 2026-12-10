@@ -1,0 +1,36 @@
+{
+  "id": "feeling-over-theory",
+  "title": "Harmony follows feeling",
+  "category": "ideas",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "Harmony should follow feeling rather than theory, and no synthesizer knowledge is needed to begin.",
+  "fullDescription": [
+    "Music theory is not the gate. On the Altar, harmony follows feeling, and no synthesizer knowledge is needed to engage with the work."
+  ],
+  "details": [],
+  "tags": [
+    "altar",
+    "harmony",
+    "intuition"
+  ],
+  "relationships": [
+    {
+      "id": "small-machines",
+      "type": "shares-technique",
+      "note": "Approachable machines make theory optional."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Altar",
+      "url": "/altar/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/altar/ (The Altar), read 2026-12-10"
+  ]
+}

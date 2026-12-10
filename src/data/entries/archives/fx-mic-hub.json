@@ -1,0 +1,65 @@
+{
+  "id": "fx-mic-hub",
+  "title": "EP-2350 FX Mic Hub",
+  "category": "archives",
+  "status": "published",
+  "featured": true,
+  "shortDescription": "An independent, unofficial creative resource for the EP-2350: free effect packs, samples, building tools and teaching.",
+  "fullDescription": [
+    "The FX Mic Hub is the machines door of the Drift. It holds free collections of effect packs across many genres, samples, tools for building your own effects and packs, a Performance Academy and community help.",
+    "It is unofficial and independent, and it is free."
+  ],
+  "details": [],
+  "tags": [
+    "ep-2350",
+    "fx packs",
+    "samples",
+    "tools",
+    "teaching"
+  ],
+  "relationships": [
+    {
+      "id": "performance-academy",
+      "type": "contains",
+      "note": "The Academy lives on the hub."
+    },
+    {
+      "id": "recovery-center",
+      "type": "contains",
+      "note": "The Recovery & Safety Center lives on the hub."
+    },
+    {
+      "id": "installation-assistant",
+      "type": "contains",
+      "note": "The Installation Assistant lives on the hub."
+    },
+    {
+      "id": "fx-share-studio",
+      "type": "contains",
+      "note": "FX Share Studio lives on the hub."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Workshop",
+      "url": "/workshop/"
+    },
+    {
+      "label": "The Archive",
+      "url": "/archive/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "EP-2350 FX Mic Hub",
+      "url": "https://fx.noladrift.com/"
+    }
+  ],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "fx.noladrift.com (EP-2350 FX Mic Hub), read 2026-12-10",
+    "noladrift.com/workshop/ (The Workshop), read 2026-12-10",
+    "noladrift.com/archive/ (The Archive), read 2026-12-10"
+  ]
+}

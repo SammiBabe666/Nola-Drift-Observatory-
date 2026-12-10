@@ -1,0 +1,37 @@
+{
+  "id": "begin-anywhere",
+  "title": "Begin with a strange sound",
+  "category": "ideas",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "Experimentation can start with a voice, a strange sound or an unnamed idea, not necessarily with a song.",
+  "fullDescription": [
+    "A piece does not have to begin as a song. On the Altar, experimentation can begin with a voice, a strange sound, or an idea that has no name yet.",
+    "Many entries in this Observatory began exactly that way."
+  ],
+  "details": [],
+  "tags": [
+    "altar",
+    "experimentation",
+    "process"
+  ],
+  "relationships": [
+    {
+      "id": "ep-2350",
+      "type": "shares-technique",
+      "note": "The voice as a starting point."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Altar",
+      "url": "/altar/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/altar/ (The Altar), read 2026-12-10"
+  ]
+}

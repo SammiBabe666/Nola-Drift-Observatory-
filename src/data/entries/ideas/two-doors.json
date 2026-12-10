@@ -1,0 +1,50 @@
+{
+  "id": "two-doors",
+  "title": "Two doors, one world",
+  "category": "ideas",
+  "status": "published",
+  "featured": true,
+  "shortDescription": "One entrance leads into the artist, the other into the machines. Both belong to the same world.",
+  "fullDescription": [
+    "NolaDrift.com opens on two doors. The first leads into the artist: the music and the philosophy. The second leads into the machines: the workshop of custom effects, samples, tools and teaching.",
+    "They are not two projects. Both belong to the same world, and this Observatory is one of the places where you can see the threads between them."
+  ],
+  "details": [],
+  "tags": [
+    "the artist",
+    "the machines",
+    "structure"
+  ],
+  "relationships": [
+    {
+      "id": "creative-identity",
+      "type": "contains",
+      "note": "The artist door."
+    },
+    {
+      "id": "fx-mic-hub",
+      "type": "contains",
+      "note": "The machines door."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The two doors (home)",
+      "url": "/"
+    },
+    {
+      "label": "The Artist",
+      "url": "/artist/"
+    },
+    {
+      "label": "The Workshop",
+      "url": "/workshop/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com (the two-door home page), read 2026-12-10"
+  ]
+}

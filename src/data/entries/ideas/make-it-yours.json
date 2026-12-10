@@ -1,0 +1,39 @@
+{
+  "id": "make-it-yours",
+  "title": "Take it, change it, make it yours",
+  "category": "ideas",
+  "status": "published",
+  "featured": true,
+  "shortDescription": "The Workshop’s invitation: take something, change it, break it, make it yours.",
+  "fullDescription": [
+    "Everything in the Workshop is offered with the same invitation: take something, change it, break it, make it yours.",
+    "It shapes how the tools are built. The Performance Academy teaches people to sound like themselves rather than like Nola Drift, and the forges hand over the means of making, not only the results."
+  ],
+  "details": [],
+  "tags": [
+    "workshop",
+    "sharing",
+    "open tools"
+  ],
+  "relationships": [
+    {
+      "id": "fx-mic-hub",
+      "type": "shares-technique",
+      "note": "The hub is that invitation put into practice."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Workshop",
+      "url": "/workshop/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/drift/ (The Drift landing page), read 2026-12-10",
+    "noladrift.com/workshop/ (The Workshop), read 2026-12-10",
+    "Stated directly by Nola Drift (project owner) in working sessions, 2026"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "familiars",
+  "title": "A shelf of familiars",
+  "category": "ideas",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "Each instrument as a familiar, with its own temperament.",
+  "fullDescription": [
+    "The Altar describes the instruments as a shelf of familiars, each with its own temperament. They are companions with moods to learn, not appliances to operate."
+  ],
+  "details": [],
+  "tags": [
+    "altar",
+    "symbolism",
+    "instruments"
+  ],
+  "relationships": [
+    {
+      "id": "op-1",
+      "type": "shares-technique",
+      "note": "One of the familiars on the shelf."
+    },
+    {
+      "id": "op-xy",
+      "type": "shares-technique",
+      "note": "One of the familiars on the shelf."
+    },
+    {
+      "id": "ep-2350",
+      "type": "shares-technique",
+      "note": "One of the familiars on the shelf."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Altar",
+      "url": "/altar/"
+    },
+    {
+      "label": "Field Guide · VIII. The Symbols of the Drift",
+      "url": "/field-guide/#symbols-of-the-drift"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/altar/ (The Altar), read 2026-12-10"
+  ]
+}

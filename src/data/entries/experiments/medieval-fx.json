@@ -1,0 +1,64 @@
+{
+  "id": "medieval-fx",
+  "title": "Medieval FX for the EP-2350",
+  "category": "experiments",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "Bell, choir and hurdy-gurdy voice effects for the FX Mic, built from sounds taken from the EP-1320 Medieval.",
+  "fullDescription": [
+    "An experiment in moving sound between machines: material from the EP-1320 Medieval became the raw stuff of bell, choir and hurdy-gurdy effects for the EP-2350.",
+    "The collection is free on the FX Mic Hub."
+  ],
+  "details": [
+    {
+      "label": "Explored",
+      "text": "Turning one instrument’s sounds into another instrument’s effects"
+    },
+    {
+      "label": "Tools",
+      "text": "EP-1320 Medieval, EP-2350"
+    }
+  ],
+  "tags": [
+    "ep-2350",
+    "bells",
+    "choir",
+    "hurdy-gurdy",
+    "resampling"
+  ],
+  "relationships": [
+    {
+      "id": "ep-1320",
+      "type": "built-with",
+      "note": "Built from sounds of the EP-1320 Medieval."
+    },
+    {
+      "id": "ep-2350",
+      "type": "runs-on",
+      "note": "An effects collection for the EP-2350."
+    },
+    {
+      "id": "fx-mic-hub",
+      "type": "documented-in",
+      "note": "Published on the FX Mic Hub."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Workshop",
+      "url": "/workshop/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Medieval FX on the hub",
+      "url": "https://fx.noladrift.com/medieval.html"
+    }
+  ],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "fx.noladrift.com (EP-2350 FX Mic Hub), read 2026-12-10",
+    "Stated directly by Nola Drift (project owner) in working sessions, 2026"
+  ]
+}

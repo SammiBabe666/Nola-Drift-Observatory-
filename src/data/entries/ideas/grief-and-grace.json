@@ -1,0 +1,38 @@
+{
+  "id": "grief-and-grace",
+  "title": "Grief and grace",
+  "category": "ideas",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "Pain is carried differently, turned into art, wisdom or boundaries. Kindness stays, without becoming submission.",
+  "fullDescription": [
+    "The Low Way asks for pain to be carried differently rather than forgotten: turned into art, into wisdom, or into boundaries. Beside it sits grace, a kindness that does not become submission.",
+    "Together they describe a way of being gentle that is also protected."
+  ],
+  "details": [],
+  "tags": [
+    "the low way",
+    "grief",
+    "grace",
+    "boundaries"
+  ],
+  "relationships": [
+    {
+      "id": "creativity-as-ritual",
+      "type": "shares-technique",
+      "note": "Art is one of the ways pain gets carried differently."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Low Way",
+      "url": "/the-low-way/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/the-low-way/ (The Low Way), read 2026-12-10"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ko-sidekick",
+  "title": "K.O. Sidekick",
+  "category": "instruments",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "The binder. A two-channel stereo mixer for blending and shaping the other machines by ear.",
+  "fullDescription": [
+    "The K.O. Sidekick is a small two-channel stereo mixer. Gain, three-band EQ, cue and faders let the other machines be blended and shaped by ear, all without a computer in the chain."
+  ],
+  "details": [
+    {
+      "label": "Kind",
+      "text": "Two-channel stereo mixer"
+    },
+    {
+      "label": "Role",
+      "text": "Blending and shaping the other machines"
+    }
+  ],
+  "tags": [
+    "mixer",
+    "eq",
+    "hands-on"
+  ],
+  "relationships": [
+    {
+      "id": "hands-over-screens",
+      "type": "expresses",
+      "note": "Mixing happens on physical faders and knobs, without a computer."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Altar",
+      "url": "/altar/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/altar/ (The Altar), read 2026-12-10"
+  ]
+}

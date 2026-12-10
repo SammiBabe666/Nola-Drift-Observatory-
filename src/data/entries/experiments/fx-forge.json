@@ -1,0 +1,67 @@
+{
+  "id": "fx-forge",
+  "title": "ND Custom FX Forge",
+  "category": "experiments",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "A browser tool for designing EP-2350 effects from scratch, with a visual signal chain designer.",
+  "fullDescription": [
+    "The Forge lets anyone design their own EP-2350 effects in a quick or an advanced mode, audition them, save builds and import existing configs.",
+    "Its companion, the FX Signal Chain Designer, turns the effect into a visible path from mic to output that can be arranged, bypassed and reordered. Hardware compatibility comes first throughout."
+  ],
+  "details": [
+    {
+      "label": "Explored",
+      "text": "Letting other people build effects, not just download them"
+    },
+    {
+      "label": "Tools",
+      "text": "Browser, EP-2350"
+    }
+  ],
+  "tags": [
+    "ep-2350",
+    "tool",
+    "effect design",
+    "signal chain"
+  ],
+  "relationships": [
+    {
+      "id": "ep-2350",
+      "type": "runs-on",
+      "note": "Builds effects for the EP-2350."
+    },
+    {
+      "id": "fx-mic-hub",
+      "type": "documented-in",
+      "note": "Lives on the FX Mic Hub."
+    },
+    {
+      "id": "make-it-yours",
+      "type": "expresses",
+      "note": "A tool for making the instrument sound like its owner."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Workshop",
+      "url": "/workshop/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Open the Forge",
+      "url": "https://fx.noladrift.com/forge.html"
+    },
+    {
+      "label": "Signal Chain Designer",
+      "url": "https://fx.noladrift.com/chain.html"
+    }
+  ],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "fx.noladrift.com (EP-2350 FX Mic Hub), read 2026-12-10",
+    "noladrift.com/workshop/ (The Workshop), read 2026-12-10"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "installation-assistant",
+  "title": "Installation Assistant",
+  "category": "archives",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "Checks your files and walks you through installing a pack, including a USB direct install and a mobile route.",
+  "fullDescription": [
+    "The Installation Assistant checks a pack’s files and guides the install step by step. USB Direct Install (Chrome or Edge on a computer) backs up the mic, checks the pack and writes it straight to the fx-mic disk; a mobile route prepares the files for a phone’s files app."
+  ],
+  "details": [],
+  "tags": [
+    "ep-2350",
+    "install",
+    "usb",
+    "mobile"
+  ],
+  "relationships": [
+    {
+      "id": "ep-2350",
+      "type": "documents",
+      "note": "Installs packs onto the EP-2350."
+    },
+    {
+      "id": "fx-forge",
+      "type": "shares-technique",
+      "note": "The Forge can hand its builds to the assistant for installing."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Workshop",
+      "url": "/workshop/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Open the assistant",
+      "url": "https://fx.noladrift.com/#assistant"
+    }
+  ],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "fx.noladrift.com (EP-2350 FX Mic Hub), read 2026-12-10",
+    "Stated directly by Nola Drift (project owner) in working sessions, 2026"
+  ]
+}

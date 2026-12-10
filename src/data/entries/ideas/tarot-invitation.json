@@ -1,0 +1,40 @@
+{
+  "id": "tarot-invitation",
+  "title": "A reading is an invitation",
+  "category": "ideas",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "Tarot as a space for reflection: take a reading as an invitation, not an instruction.",
+  "fullDescription": [
+    "The Tarot Room uses Waite-tradition imagery as a space for reflection rather than prediction. A reading is an invitation, not an instruction."
+  ],
+  "details": [],
+  "tags": [
+    "tarot",
+    "reflection",
+    "symbolism"
+  ],
+  "relationships": [
+    {
+      "id": "creativity-as-ritual",
+      "type": "shares-technique",
+      "note": "Drawing cards as a small ritual of reflection."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Tarot Room",
+      "url": "/tarot/"
+    },
+    {
+      "label": "Field Guide · VII. The Tarot Room",
+      "url": "/field-guide/#the-tarot-room"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/drift/ (The Drift landing page), read 2026-12-10"
+  ]
+}

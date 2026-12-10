@@ -1,0 +1,38 @@
+{
+  "id": "rest-and-joy",
+  "title": "Rest and joy",
+  "category": "ideas",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "Worth is not measured by output. Happiness does not cancel what you survived.",
+  "fullDescription": [
+    "Two of the Low Way’s tenets protect the maker as much as the work: honor rest, because worth is not measured by output, and let joy be resistance, because happiness does not cancel what you survived.",
+    "It is the reason unfinished things are welcome here. Not everything has to become a finished piece."
+  ],
+  "details": [],
+  "tags": [
+    "the low way",
+    "rest",
+    "joy",
+    "creative freedom"
+  ],
+  "relationships": [
+    {
+      "id": "intimate-settings",
+      "type": "shares-technique",
+      "note": "Making music from a place of rest, even from bed."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Low Way",
+      "url": "/the-low-way/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/the-low-way/ (The Low Way), read 2026-12-10"
+  ]
+}

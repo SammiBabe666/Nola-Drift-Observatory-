@@ -1,0 +1,48 @@
+{
+  "id": "ep-1320",
+  "title": "EP-1320 Medieval",
+  "category": "instruments",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "The reliquary. A sampler and drum machine carrying a library of old instruments and ancient textures.",
+  "fullDescription": [
+    "The EP-1320 \"Medieval\" handles beats and sampled sound. Its built-in library leans toward old instruments and ancient textures, which suits a sound that reaches back toward bells, choirs and drones.",
+    "Its sounds travelled: the Medieval FX collection for the EP-2350 was built from EP-1320 material."
+  ],
+  "details": [
+    {
+      "label": "Kind",
+      "text": "Sampler and drum machine"
+    },
+    {
+      "label": "Role",
+      "text": "Beats and sampled sound"
+    }
+  ],
+  "tags": [
+    "teenage engineering",
+    "sampler",
+    "drum machine",
+    "old instruments"
+  ],
+  "relationships": [
+    {
+      "id": "small-machines",
+      "type": "expresses",
+      "note": "One of the small, limited machines on the Altar."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Altar",
+      "url": "/altar/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/altar/ (The Altar), read 2026-12-10",
+    "fx.noladrift.com (EP-2350 FX Mic Hub), read 2026-12-10"
+  ]
+}

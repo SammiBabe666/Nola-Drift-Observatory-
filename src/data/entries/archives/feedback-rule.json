@@ -1,0 +1,48 @@
+{
+  "id": "feedback-rule",
+  "title": "No effect may feed on itself",
+  "category": "archives",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "A technical discovery turned into a rule: after one effect fed back on her own mic, every effect on the hub was capped against feedback.",
+  "fullDescription": [
+    "What happened: one of the early EP-2350 effects fed back on itself while Nola Drift was using it on her own mic.",
+    "What changed: it became a rule for the whole hub. No effect in any collection may feed back on itself, and every pack was checked and capped to keep it that way."
+  ],
+  "details": [
+    {
+      "label": "Kind",
+      "text": "Technical discovery and safety rule"
+    }
+  ],
+  "tags": [
+    "ep-2350",
+    "technical discovery",
+    "safety",
+    "feedback"
+  ],
+  "relationships": [
+    {
+      "id": "ep-2350",
+      "type": "documents",
+      "note": "A safety rule for every EP-2350 effect on the hub."
+    },
+    {
+      "id": "fx-mic-hub",
+      "type": "documented-in",
+      "note": "Applied across the whole hub."
+    }
+  ],
+  "websiteLinks": [],
+  "externalLinks": [
+    {
+      "label": "EP-2350 FX Mic Hub",
+      "url": "https://fx.noladrift.com/"
+    }
+  ],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "Stated directly by Nola Drift (project owner) in working sessions, 2026"
+  ]
+}

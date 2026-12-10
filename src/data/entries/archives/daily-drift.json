@@ -1,0 +1,43 @@
+{
+  "id": "daily-drift",
+  "title": "The Daily Drift",
+  "category": "archives",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "One omen and one creative experiment, every day.",
+  "fullDescription": [
+    "The Daily Drift offers one omen and one small creative experiment a day. It is a practice more than a publication, a nudge toward making something today."
+  ],
+  "details": [],
+  "tags": [
+    "daily",
+    "omens",
+    "experiments",
+    "practice"
+  ],
+  "relationships": [
+    {
+      "id": "begin-anywhere",
+      "type": "expresses",
+      "note": "Each day’s experiment is a small, strange place to begin."
+    },
+    {
+      "id": "tarot-invitation",
+      "type": "shares-technique",
+      "note": "An omen offered as an invitation."
+    }
+  ],
+  "websiteLinks": [],
+  "externalLinks": [
+    {
+      "label": "Open the Daily Drift",
+      "url": "https://daily.noladrift.com/"
+    }
+  ],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/drift/ (The Drift landing page), read 2026-12-10",
+    "Stated directly by Nola Drift (project owner) in working sessions, 2026"
+  ]
+}

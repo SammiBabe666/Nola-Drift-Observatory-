@@ -1,0 +1,58 @@
+{
+  "id": "op-1",
+  "title": "OP-1 (original)",
+  "category": "instruments",
+  "status": "published",
+  "featured": true,
+  "shortDescription": "The sketchbook. Synths, sampling and a four-track tape machine in one small body, where ideas are first caught and built.",
+  "fullDescription": [
+    "The original OP-1, not the OP-1 Field, is where ideas get sketched and built up. It holds synth engines, a sampler and a four-track tape machine, so a thought can become a layered piece without ever touching a computer.",
+    "This particular unit is modded. Through the Hundekraft OP-1 Workshop it runs community plugins, among them three that Nola Drift built herself: the Cathedral of the Hollow Saint, Bloodmoon and the Tarot Oracle."
+  ],
+  "details": [
+    {
+      "label": "Kind",
+      "text": "Synthesizer, sampler and four-track tape recorder"
+    },
+    {
+      "label": "Role",
+      "text": "Sketching and building ideas"
+    }
+  ],
+  "tags": [
+    "teenage engineering",
+    "synthesizer",
+    "sampler",
+    "tape",
+    "modded"
+  ],
+  "relationships": [
+    {
+      "id": "hundekraft",
+      "type": "modded-with",
+      "note": "This OP-1 is modded through the Hundekraft OP-1 Workshop so it can run community plugins."
+    },
+    {
+      "id": "small-machines",
+      "type": "expresses",
+      "note": "One of the small, limited machines the Altar describes as the heart of the practice."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Altar",
+      "url": "/altar/"
+    },
+    {
+      "label": "The Workshop",
+      "url": "/workshop/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/altar/ (The Altar), read 2026-12-10",
+    "noladrift.com/workshop/ (The Workshop), read 2026-12-10"
+  ]
+}

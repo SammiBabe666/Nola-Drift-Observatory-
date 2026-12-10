@@ -1,0 +1,80 @@
+{
+  "id": "hollow-saint",
+  "title": "Cathedral of the Hollow Saint",
+  "category": "experiments",
+  "status": "published",
+  "featured": true,
+  "shortDescription": "A haunted hurdy-gurdy for the OP-1, made from pure synthesis: bowed strings, a drone and a buzzing bridge.",
+  "fullDescription": [
+    "What was explored: whether the voice of a hurdy-gurdy could live inside the OP-1 without a single sample. The answer is a synth plugin with bowed melody strings, a drone and a buzzing bridge, built entirely from synthesis.",
+    "It is released as a free download (version 0.7.8 at the time of writing) and needs a modded OP-1."
+  ],
+  "details": [
+    {
+      "label": "Explored",
+      "text": "A bowed, buzzing hurdy-gurdy voice built without samples"
+    },
+    {
+      "label": "Tools",
+      "text": "Original OP-1 with Hundekraft"
+    },
+    {
+      "label": "Version",
+      "text": "0.7.8"
+    }
+  ],
+  "tags": [
+    "op-1 plugin",
+    "hurdy-gurdy",
+    "synthesis",
+    "drone"
+  ],
+  "relationships": [
+    {
+      "id": "op-1",
+      "type": "runs-on",
+      "note": "A synth plugin for the original OP-1."
+    },
+    {
+      "id": "hundekraft",
+      "type": "requires",
+      "note": "Needs an OP-1 modded through the Hundekraft OP-1 Workshop."
+    },
+    {
+      "id": "hurdy-gurdy-xy",
+      "type": "shares-technique",
+      "note": "Both are bowed-string hurdy-gurdy voices; the Workshop notes they are separate instruments."
+    },
+    {
+      "id": "medieval-fx",
+      "type": "shares-technique",
+      "note": "Both reach for the hurdy-gurdy as a sound source."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Workshop",
+      "url": "/workshop/"
+    },
+    {
+      "label": "The Archive",
+      "url": "/archive/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Source on GitHub",
+      "url": "https://github.com/SammiBabe666/Project_Hollow_Saint"
+    },
+    {
+      "label": "Demo video",
+      "url": "https://noladrift.com/video/hollow-saint-demo.mp4"
+    }
+  ],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/workshop/ (The Workshop), read 2026-12-10",
+    "noladrift.com/archive/ (The Archive), read 2026-12-10"
+  ]
+}

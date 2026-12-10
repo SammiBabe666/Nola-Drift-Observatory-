@@ -1,0 +1,31 @@
+{
+  "id": "creative-identity",
+  "title": "Not a character",
+  "category": "ideas",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "Nola Drift is not a character, a costume or an escape. It is another way of expressing who she is.",
+  "fullDescription": [
+    "The Artist page is clear on this point: Nola Drift is not a character, a costume or an escape from reality. It is an extension of a real life, part of learning to live rather than only survive."
+  ],
+  "details": [],
+  "tags": [
+    "the artist",
+    "identity",
+    "creative identity"
+  ],
+  "relationships": [],
+  "websiteLinks": [
+    {
+      "label": "The Artist",
+      "url": "/artist/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/drift/ (The Drift landing page), read 2026-12-10",
+    "Stated directly by Nola Drift (project owner) in working sessions, 2026"
+  ]
+}

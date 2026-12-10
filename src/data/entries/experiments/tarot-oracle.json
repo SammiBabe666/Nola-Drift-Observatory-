@@ -1,0 +1,81 @@
+{
+  "id": "tarot-oracle",
+  "title": "Tarot Oracle",
+  "category": "experiments",
+  "status": "published",
+  "featured": true,
+  "shortDescription": "A three-card reading hidden inside the OP-1: past, present and future, drawn from the 78-card Rider-Waite-Smith deck.",
+  "fullDescription": [
+    "What was explored: whether an instrument could hold a ritual as well as a sound. The Tarot Oracle is a Hundekraft tool plugin that draws three cards (past, present, future) from the 78-card Rider-Waite-Smith deck, fully offline.",
+    "Its interpretations are original writing based on A. E. Waite’s Pictorial Key to the Tarot (1910). The same reading can be drawn online in the Tarot Room."
+  ],
+  "details": [
+    {
+      "label": "Explored",
+      "text": "A divination tool living inside a synthesizer"
+    },
+    {
+      "label": "Tools",
+      "text": "Original OP-1 with Hundekraft (.knl plugin)"
+    },
+    {
+      "label": "Status",
+      "text": "Test build"
+    }
+  ],
+  "tags": [
+    "op-1 plugin",
+    "tarot",
+    "hundekraft",
+    "tool"
+  ],
+  "relationships": [
+    {
+      "id": "op-1",
+      "type": "runs-on",
+      "note": "A tool plugin hidden inside the original OP-1."
+    },
+    {
+      "id": "hundekraft",
+      "type": "requires",
+      "note": "Built as a Hundekraft .knl plugin."
+    },
+    {
+      "id": "tarot-invitation",
+      "type": "expresses",
+      "note": "The plugin carries the Tarot Room’s idea of a reading as an invitation."
+    },
+    {
+      "id": "creativity-as-ritual",
+      "type": "expresses",
+      "note": "A ritual object built into an instrument."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Tarot Room",
+      "url": "/tarot/"
+    },
+    {
+      "label": "The Workshop",
+      "url": "/workshop/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Tarot Oracle site",
+      "url": "https://sammibabe666.github.io/op1-tarot-reader-for-HK/docs/"
+    },
+    {
+      "label": "Source on GitHub",
+      "url": "https://github.com/SammiBabe666/op1-tarot-reader-for-HK"
+    }
+  ],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/workshop/ (The Workshop), read 2026-12-10",
+    "noladrift.com/archive/ (The Archive), read 2026-12-10",
+    "Stated directly by Nola Drift (project owner) in working sessions, 2026"
+  ]
+}

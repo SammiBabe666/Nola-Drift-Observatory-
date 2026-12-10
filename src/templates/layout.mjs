@@ -1,0 +1,102 @@
+// Shared page frame: head, the Nola Drift masthead (mirroring noladrift.com's
+// navigation, with The Observatory added under "Explore the Drift"), and footer.
+
+export const esc = (s = '') => String(s)
+  .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+  .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+
+export const SITE = 'https://noladrift.com';
+
+// Mirrors `nav` in NolaDrift.com/src/data/site.mjs, plus The Observatory.
+export const NAV = [
+  { path: '/drift/', label: 'The Drift' },
+  { path: '/artist/', label: 'The Artist' },
+  { path: '/sound/', label: 'The Sound' },
+  { path: '/discography/', label: 'Discography' },
+  {
+    id: 'explore', label: 'Explore the Drift', items: [
+      { path: '/field-guide/', label: 'The Field Guide', note: 'the reference manual' },
+      { path: '/observatory/', label: 'The Observatory', note: 'the living map' },
+      { path: '/the-low-way/', label: 'The Low Way', note: 'the philosophy' },
+      { path: '/altar/', label: 'The Altar', note: 'the instruments' },
+      { path: '/workshop/', label: 'The Workshop', note: 'what she builds' },
+      { path: '/tarot/', label: 'The Tarot Room', note: 'draw three cards' },
+      { path: '/daily/', href: 'https://daily.noladrift.com/', label: 'Daily Drift', note: 'an omen a day' },
+      { path: '/archive/', label: 'The Archive', note: 'everything left behind' },
+    ],
+  },
+  { path: '/contact/', label: 'Contact' },
+];
+
+// When built from NolaDrift.com (build.mjs --site-data=…/src/data/site.mjs), the main site's own
+// nav is used so the two can never drift apart; The Observatory is added if it isn't there yet.
+let activeNav = NAV;
+export function useSiteNav(nav) {
+  if (!Array.isArray(nav) || !nav.length) return;
+  const copy = nav.map((i) => (i.items ? { ...i, items: [...i.items] } : { ...i }));
+  const group = copy.find((i) => i.items && i.id === 'explore') || copy.find((i) => i.items);
+  if (group && !group.items.some((s) => s.path === '/observatory/')) {
+    const at = group.items.findIndex((s) => s.path === '/field-guide/');
+    group.items.splice(at + 1, 0, { path: '/observatory/', label: 'The Observatory', note: 'the living map' });
+  }
+  activeNav = copy;
+}
+
+function navHtml() {
+  return activeNav.map((item) => {
+    if (!item.items) return `<a href="${item.href || item.path}">${esc(item.label)}</a>`;
+    const links = item.items.map((s) => {
+      const here = s.path === '/observatory/';
+      return `<li><a href="${s.href || s.path}"${here ? ' aria-current="page"' : ''}>${esc(s.label)}${s.note ? `<span class="nav-note">${esc(s.note)}</span>` : ''}</a></li>`;
+    }).join('');
+    return `<details class="nav-d nav-group is-here"><summary class="nav-sum">${esc(item.label)}<span class="nav-caret" aria-hidden="true"></span></summary><ul class="nav-sub">${links}</ul></details>`;
+  }).join('\n        ');
+}
+
+export function page({ title, description, path, body, assets, standalone, bodyClass = '', extraHead = '' }) {
+  const fullTitle = title === 'The Observatory' ? 'The Observatory · A Living Map of Nola Drift' : `${title} · The Observatory · Nola Drift`;
+  return `<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${esc(fullTitle)}</title>
+  <meta name="description" content="${esc(description)}">
+  <link rel="canonical" href="${SITE}${path}">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#09080c">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nola Drift">
+  <meta property="og:title" content="${esc(fullTitle)}">
+  <meta property="og:description" content="${esc(description)}">
+  <meta property="og:url" content="${SITE}${path}">
+  <meta name="twitter:card" content="summary">
+  <script>document.documentElement.classList.replace('no-js','js')</script>
+  ${standalone ? '' : '<link rel="stylesheet" href="/css/site.css">'}
+  <link rel="stylesheet" href="${assets.css}">
+  <link rel="preload" href="${assets.data}" as="fetch" crossorigin>
+  ${extraHead}
+</head>
+<body class="obs ${bodyClass}">
+  <a class="skip obs-skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="masthead-in">
+      <a class="logo obs-logo" href="/" aria-label="Nola Drift, home"><span class="obs-logo-mark">Nola Drift</span><span class="obs-logo-sub">haunted comfort music</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-obs-menu>Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        ${navHtml()}
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+${body}
+  </main>
+  <footer class="obs-footer">
+    <p class="obs-footer-line">The Observatory is part of <a href="/">Nola Drift</a> · The Static Oracle · Cincinnati, Ohio</p>
+    <p class="obs-footer-line obs-dim">Every star here is documented. Imagination is welcome; it never passes as fact.</p>
+  </footer>
+  <script src="${assets.js}" defer></script>
+</body>
+</html>
+`;
+}

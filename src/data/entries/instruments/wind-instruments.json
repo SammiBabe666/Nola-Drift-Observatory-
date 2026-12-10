@@ -1,0 +1,47 @@
+{
+  "id": "wind-instruments",
+  "title": "Wind instruments",
+  "category": "instruments",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "The breath. Whistles, flutes and an ocarina, several of them 3D-printed, adding acoustic air to the electronics.",
+  "fullDescription": [
+    "A small gathering of whistles, flutes and an ocarina sits among the machines, several of them 3D-printed. They bring breath, melody and acoustic air into the sound."
+  ],
+  "details": [
+    {
+      "label": "Kind",
+      "text": "Acoustic wind instruments"
+    },
+    {
+      "label": "Role",
+      "text": "Breath, melody and air"
+    }
+  ],
+  "tags": [
+    "acoustic",
+    "breath",
+    "flute",
+    "ocarina",
+    "3d printed"
+  ],
+  "relationships": [
+    {
+      "id": "breath",
+      "type": "expresses",
+      "note": "The most literal form of breath on the Altar."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Altar",
+      "url": "/altar/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/altar/ (The Altar), read 2026-12-10"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "small-machines",
+  "title": "Small machines with limits",
+  "category": "ideas",
+  "status": "published",
+  "featured": true,
+  "shortDescription": "Limits on purpose. Constraints force decisions, invite accidents and keep music close to the hands.",
+  "fullDescription": [
+    "The machines on the Altar are small on purpose. Their limits force decisions, invite happy accidents and keep the music close to the hands.",
+    "It is also why no synthesizer knowledge is needed to engage with the work. Small machines are approachable machines."
+  ],
+  "details": [],
+  "tags": [
+    "altar",
+    "constraint",
+    "hardware"
+  ],
+  "relationships": [
+    {
+      "id": "hands-over-screens",
+      "type": "shares-technique",
+      "note": "Small machines keep the work physical."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Altar",
+      "url": "/altar/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/altar/ (The Altar), read 2026-12-10"
+  ]
+}

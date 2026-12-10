@@ -1,0 +1,58 @@
+{
+  "id": "sample-forge",
+  "title": "Sample Forge",
+  "category": "experiments",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "Turns four of your own sounds into checked 1.wav to 4.wav files that fit the mic’s storage.",
+  "fullDescription": [
+    "The Sample Forge solves a practical problem: getting your own sounds onto the EP-2350. It converts four sounds into checked 1.wav to 4.wav files that fit within the mic’s storage."
+  ],
+  "details": [
+    {
+      "label": "Tools",
+      "text": "Browser, EP-2350"
+    }
+  ],
+  "tags": [
+    "ep-2350",
+    "tool",
+    "samples",
+    "conversion"
+  ],
+  "relationships": [
+    {
+      "id": "ep-2350",
+      "type": "runs-on",
+      "note": "Prepares samples for the EP-2350."
+    },
+    {
+      "id": "fx-mic-hub",
+      "type": "documented-in",
+      "note": "Lives on the FX Mic Hub."
+    },
+    {
+      "id": "whisper-samples",
+      "type": "shares-technique",
+      "note": "The same idea, opened up to everyone: your own sounds inside the mic."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Workshop",
+      "url": "/workshop/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Open the Sample Forge",
+      "url": "https://fx.noladrift.com/sample-forge.html"
+    }
+  ],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "fx.noladrift.com (EP-2350 FX Mic Hub), read 2026-12-10",
+    "noladrift.com/workshop/ (The Workshop), read 2026-12-10"
+  ]
+}

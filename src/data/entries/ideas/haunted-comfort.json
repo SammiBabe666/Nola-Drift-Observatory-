@@ -1,0 +1,37 @@
+{
+  "id": "haunted-comfort",
+  "title": "Haunted comfort",
+  "category": "ideas",
+  "status": "published",
+  "featured": true,
+  "shortDescription": "The name for the sound: a place where the darker parts of ourselves are allowed to rest.",
+  "fullDescription": [
+    "Haunted comfort is how the music describes itself. Drawn from witch house, dark ambient and experimental electronics, made with small machines, samples and distorted voices, it is meant as a place for the darker parts of oneself to rest rather than be fixed."
+  ],
+  "details": [],
+  "tags": [
+    "the sound",
+    "witch house",
+    "dark ambient"
+  ],
+  "relationships": [
+    {
+      "id": "ep-2350",
+      "type": "shares-technique",
+      "note": "Distorted, haunted voices are part of how the sound is made."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Sound",
+      "url": "/sound/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/drift/ (The Drift landing page), read 2026-12-10",
+    "noladrift.com (the two-door home page), read 2026-12-10"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "op-xy",
+  "title": "OP-XY",
+  "category": "instruments",
+  "status": "published",
+  "featured": true,
+  "shortDescription": "The composer. Synth engines, drums and sequencing in one unit, so whole pieces can take shape away from a screen.",
+  "fullDescription": [
+    "The OP-XY is where composing and arranging happen. Synth engines, drums and a sequencer live together in one instrument, which lets an entire piece take shape away from a computer.",
+    "It is also a site of custom firmware experiments. Through the Open-XY SDK, Nola Drift has written her own sound engines for it: Daath, a witch house bass engine, and a bowed-string Hurdy Gurdy."
+  ],
+  "details": [
+    {
+      "label": "Kind",
+      "text": "Synthesizer and sequencer"
+    },
+    {
+      "label": "Role",
+      "text": "Composing and arranging"
+    }
+  ],
+  "tags": [
+    "teenage engineering",
+    "synthesizer",
+    "sequencer",
+    "composition",
+    "custom firmware"
+  ],
+  "relationships": [
+    {
+      "id": "open-xy",
+      "type": "modded-with",
+      "note": "Custom firmware experiments on the OP-XY are built with the Open-XY SDK."
+    },
+    {
+      "id": "hands-over-screens",
+      "type": "expresses",
+      "note": "Its sequencing lets whole pieces take shape away from a computer."
+    },
+    {
+      "id": "small-machines",
+      "type": "expresses",
+      "note": "One of the small, limited machines on the Altar."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Altar",
+      "url": "/altar/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/altar/ (The Altar), read 2026-12-10",
+    "noladrift.com/workshop/ (The Workshop), read 2026-12-10"
+  ]
+}

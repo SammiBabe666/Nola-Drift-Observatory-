@@ -1,0 +1,45 @@
+{
+  "id": "hichord",
+  "title": "HiChord",
+  "category": "instruments",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "The harmonist. A pocket instrument that plays a whole chord with one key press.",
+  "fullDescription": [
+    "The HiChord brings harmony to the Altar. One key press plays a whole chord, so harmony can be reached by feel instead of by working it out on paper."
+  ],
+  "details": [
+    {
+      "label": "Kind",
+      "text": "Pocket chord instrument"
+    },
+    {
+      "label": "Role",
+      "text": "Harmony"
+    }
+  ],
+  "tags": [
+    "chords",
+    "harmony",
+    "pocket instrument"
+  ],
+  "relationships": [
+    {
+      "id": "feeling-over-theory",
+      "type": "expresses",
+      "note": "Whole chords under one key: harmony that follows feeling rather than theory."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Altar",
+      "url": "/altar/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/altar/ (The Altar), read 2026-12-10"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "fx-share-studio",
+  "title": "FX Share Studio",
+  "category": "archives",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "Share effect recipes as QR cards and links, locally, with no accounts, uploads or database.",
+  "fullDescription": [
+    "FX Share Studio lets people share EP-2350 recipes as QR cards, share links, JSON and ZIP files. It is local-first: no accounts, no database, no uploads. Remixes keep their attribution."
+  ],
+  "details": [],
+  "tags": [
+    "ep-2350",
+    "sharing",
+    "qr",
+    "local-first"
+  ],
+  "relationships": [
+    {
+      "id": "nd-fx-maker",
+      "type": "built-with",
+      "note": "Integrated with ND FX Maker."
+    },
+    {
+      "id": "make-it-yours",
+      "type": "expresses",
+      "note": "Remixing with credit kept intact."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Workshop",
+      "url": "/workshop/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Open FX Share Studio",
+      "url": "https://fx.noladrift.com/share.html"
+    }
+  ],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "fx.noladrift.com (EP-2350 FX Mic Hub), read 2026-12-10",
+    "Stated directly by Nola Drift (project owner) in working sessions, 2026"
+  ]
+}

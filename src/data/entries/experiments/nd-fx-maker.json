@@ -1,0 +1,62 @@
+{
+  "id": "nd-fx-maker",
+  "title": "ND FX Maker",
+  "category": "experiments",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "Mix effects and sounds from any collection, vocal characters included, into one custom pack ready for the mic.",
+  "fullDescription": [
+    "ND FX Maker treats the collections as a shared well. Effects and sounds from any of them, including the vocal characters, can be mixed into a single custom pack ready to copy onto the mic."
+  ],
+  "details": [
+    {
+      "label": "Tools",
+      "text": "Browser, EP-2350"
+    }
+  ],
+  "tags": [
+    "ep-2350",
+    "tool",
+    "remix",
+    "custom pack"
+  ],
+  "relationships": [
+    {
+      "id": "ep-2350",
+      "type": "runs-on",
+      "note": "Builds packs for the EP-2350."
+    },
+    {
+      "id": "fx-mic-hub",
+      "type": "documented-in",
+      "note": "Lives on the FX Mic Hub."
+    },
+    {
+      "id": "vocal-characters",
+      "type": "built-with",
+      "note": "Can draw on the vocal character library."
+    },
+    {
+      "id": "make-it-yours",
+      "type": "expresses",
+      "note": "Take pieces from everywhere and make a pack of your own."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Workshop",
+      "url": "/workshop/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Open ND FX Maker",
+      "url": "https://fx.noladrift.com/build.html"
+    }
+  ],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "fx.noladrift.com (EP-2350 FX Mic Hub), read 2026-12-10"
+  ]
+}

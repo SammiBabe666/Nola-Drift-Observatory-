@@ -1,0 +1,48 @@
+{
+  "id": "hundekraft",
+  "title": "Hundekraft OP-1 Workshop",
+  "category": "instruments",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "The hidden door. The community mod for the original OP-1 that lets it run plugins it was never shipped with.",
+  "fullDescription": [
+    "Hundekraft is the community modding route for the original OP-1. A modded unit can run plugins it was never shipped with, and every OP-1 creation Nola Drift has released depends on it.",
+    "The Tarot Oracle, for example, is a Hundekraft .knl tool plugin. The Workshop page sends anyone who wants to try these plugins to the Hundekraft install guide first."
+  ],
+  "details": [
+    {
+      "label": "Kind",
+      "text": "Software tool (community firmware mod)"
+    },
+    {
+      "label": "Role",
+      "text": "Opens the OP-1 to custom plugins"
+    }
+  ],
+  "tags": [
+    "software",
+    "firmware",
+    "op-1",
+    "plugins",
+    "community"
+  ],
+  "relationships": [],
+  "websiteLinks": [
+    {
+      "label": "The Workshop",
+      "url": "/workshop/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Hundekraft OP-1 Workshop install guide",
+      "url": "https://hundekraft.github.io/op1-workshop/"
+    }
+  ],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/workshop/ (The Workshop), read 2026-12-10",
+    "noladrift.com/altar/ (The Altar), read 2026-12-10"
+  ]
+}

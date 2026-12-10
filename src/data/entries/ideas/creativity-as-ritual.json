@@ -1,0 +1,43 @@
+{
+  "id": "creativity-as-ritual",
+  "title": "Creativity as ritual",
+  "category": "ideas",
+  "status": "published",
+  "featured": true,
+  "shortDescription": "The desk of machines as an altar, and making as a ritual for giving form to what words cannot hold.",
+  "fullDescription": [
+    "The Altar names the creative space directly: a desk of machines that is an altar to the creative process. Making is treated as a ritual, not a production line.",
+    "The Low Way gives the reason: create what you cannot explain, using art and ritual to give form to what words cannot hold."
+  ],
+  "details": [],
+  "tags": [
+    "altar",
+    "ritual",
+    "making"
+  ],
+  "relationships": [
+    {
+      "id": "familiars",
+      "type": "shares-technique",
+      "note": "On an altar, the instruments become familiars."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Altar",
+      "url": "/altar/"
+    },
+    {
+      "label": "The Low Way",
+      "url": "/the-low-way/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/altar/ (The Altar), read 2026-12-10",
+    "noladrift.com/drift/ (The Drift landing page), read 2026-12-10",
+    "noladrift.com/the-low-way/ (The Low Way), read 2026-12-10"
+  ]
+}

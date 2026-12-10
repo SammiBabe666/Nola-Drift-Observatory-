@@ -1,0 +1,38 @@
+{
+  "id": "low-bit",
+  "title": "Low-bit",
+  "category": "archives",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "A gallery of dithered images of the machines and the world around them.",
+  "fullDescription": [
+    "Low-bit is a visual record kept in the Archive: dithered images of the machines and related imagery. The same dithered gear photographs appear across the Drift’s visual language."
+  ],
+  "details": [],
+  "tags": [
+    "visual",
+    "dithering",
+    "machines",
+    "imagery"
+  ],
+  "relationships": [
+    {
+      "id": "familiars",
+      "type": "expresses",
+      "note": "Portraits of the familiars."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Archive",
+      "url": "/archive/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/archive/ (The Archive), read 2026-12-10",
+    "Stated directly by Nola Drift (project owner) in working sessions, 2026"
+  ]
+}

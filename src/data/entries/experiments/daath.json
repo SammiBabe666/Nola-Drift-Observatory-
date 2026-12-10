@@ -1,0 +1,71 @@
+{
+  "id": "daath",
+  "title": "Daath",
+  "category": "experiments",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "A witch house bass engine for the OP-XY: five oscillators, a sub, distortion and a monochrome grimoire screen.",
+  "fullDescription": [
+    "Daath is a bass engine for the OP-XY. Five oscillators, a sub and distortion sit behind a monochrome screen drawn like a grimoire.",
+    "What was discovered: release 1.0 was measured on a real OP-XY at 3.461% of processing per voice, just inside the SDK’s 3.5% recommendation. A dark, heavy sound can still be a polite guest on the instrument."
+  ],
+  "details": [
+    {
+      "label": "Explored",
+      "text": "A heavy witch house bass within a strict processing budget"
+    },
+    {
+      "label": "Tools",
+      "text": "OP-XY, Open-XY SDK"
+    },
+    {
+      "label": "Measured",
+      "text": "3.461% per voice on hardware (SDK guidance: 3.5%)"
+    },
+    {
+      "label": "License",
+      "text": "MIT"
+    }
+  ],
+  "tags": [
+    "op-xy engine",
+    "bass",
+    "witch house",
+    "open-xy",
+    "performance budget"
+  ],
+  "relationships": [
+    {
+      "id": "op-xy",
+      "type": "runs-on",
+      "note": "A bass engine measured on a real OP-XY."
+    },
+    {
+      "id": "open-xy",
+      "type": "requires",
+      "note": "Built with the Open-XY SDK and measured against its guidance."
+    },
+    {
+      "id": "darkness-and-beauty",
+      "type": "expresses",
+      "note": "A grimoire screen and a witch house bass: darkness made into a beautiful object."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Workshop",
+      "url": "/workshop/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Source on GitHub",
+      "url": "https://github.com/SammiBabe666/Daath-OP-XY-WitchHouse-engine"
+    }
+  ],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/workshop/ (The Workshop), read 2026-12-10"
+  ]
+}

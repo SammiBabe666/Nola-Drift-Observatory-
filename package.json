@@ -1,0 +1,22 @@
+{
+  "name": "nola-drift-observatory",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Observatory: a living map of the creative world of Nola Drift.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node build.mjs",
+    "build:standalone": "node build.mjs --standalone",
+    "validate": "node scripts/validate.mjs",
+    "check": "node scripts/validate.mjs && node scripts/check-links.mjs",
+    "preview": "node build.mjs --standalone && node scripts/serve.mjs",
+    "test": "node --test tests/unit/*.test.mjs",
+    "test:e2e": "node build.mjs --standalone && node tests/e2e/run.mjs",
+    "new-entry": "node scripts/new-entry.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  },
+  "license": "SEE LICENSE IN README.md"
+}

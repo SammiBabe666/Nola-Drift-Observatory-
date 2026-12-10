@@ -1,0 +1,75 @@
+{
+  "id": "bloodmoon",
+  "title": "Bloodmoon",
+  "category": "experiments",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "A dark organ with a haunted bell for the OP-1, whose held notes slowly drift out of tune.",
+  "fullDescription": [
+    "Bloodmoon is a synth engine for the OP-1: a dark organ paired with a haunted bell. Its defining behaviour is instability. Hold a note and it drifts out of tune, as if the instrument were remembering something.",
+    "It is released as a free download (version 1.5.2 at the time of writing)."
+  ],
+  "details": [
+    {
+      "label": "Explored",
+      "text": "An organ whose held notes drift out of tune"
+    },
+    {
+      "label": "Tools",
+      "text": "Original OP-1 with Hundekraft"
+    },
+    {
+      "label": "Version",
+      "text": "1.5.2"
+    }
+  ],
+  "tags": [
+    "op-1 plugin",
+    "organ",
+    "bell",
+    "detune"
+  ],
+  "relationships": [
+    {
+      "id": "op-1",
+      "type": "runs-on",
+      "note": "A synth engine for the original OP-1."
+    },
+    {
+      "id": "hundekraft",
+      "type": "requires",
+      "note": "Needs a modded OP-1."
+    },
+    {
+      "id": "bronze-choir",
+      "type": "shares-technique",
+      "note": "Both are built around bell voices."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Workshop",
+      "url": "/workshop/"
+    },
+    {
+      "label": "The Archive",
+      "url": "/archive/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Source on GitHub",
+      "url": "https://github.com/SammiBabe666/Project_Bloodmoon"
+    },
+    {
+      "label": "Demo on the FX Mic Hub",
+      "url": "https://fx.noladrift.com/works.html#bloodmoon"
+    }
+  ],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/workshop/ (The Workshop), read 2026-12-10",
+    "noladrift.com/archive/ (The Archive), read 2026-12-10"
+  ]
+}

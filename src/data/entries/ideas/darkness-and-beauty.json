@@ -1,0 +1,42 @@
+{
+  "id": "darkness-and-beauty",
+  "title": "Darkness and beauty",
+  "category": "ideas",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "Darkness is acknowledged, not obeyed. Beauty does not have to be conventional to be real.",
+  "fullDescription": [
+    "One of the Low Way’s tenets is to witness the darkness: to acknowledge grief and fear without letting them define you. Its gothic dimension adds the other half, that beauty need not be conventional.",
+    "The Altar puts it in one line that recurs across the site: darkness does not have to make you cruel."
+  ],
+  "details": [],
+  "tags": [
+    "the low way",
+    "gothic",
+    "darkness"
+  ],
+  "relationships": [
+    {
+      "id": "haunted-comfort",
+      "type": "shares-technique",
+      "note": "Haunted comfort is darkness offered as a place to rest."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Low Way",
+      "url": "/the-low-way/"
+    },
+    {
+      "label": "The Altar",
+      "url": "/altar/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/the-low-way/ (The Low Way), read 2026-12-10",
+    "noladrift.com/altar/ (The Altar), read 2026-12-10"
+  ]
+}

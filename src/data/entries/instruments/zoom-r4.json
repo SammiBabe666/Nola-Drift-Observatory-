@@ -1,0 +1,70 @@
+{
+  "id": "zoom-r4",
+  "title": "Zoom R4 MultiTrak",
+  "category": "instruments",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "The witness. A 32-bit float multitrack recorder that everything else plays into.",
+  "fullDescription": [
+    "The Zoom R4 is the recorder at the end of the chain. Everything the other instruments play is captured here, in 32-bit float, ready to be kept."
+  ],
+  "details": [
+    {
+      "label": "Kind",
+      "text": "32-bit float multitrack recorder"
+    },
+    {
+      "label": "Role",
+      "text": "Recording and capturing"
+    }
+  ],
+  "tags": [
+    "recorder",
+    "multitrack",
+    "32-bit float"
+  ],
+  "relationships": [
+    {
+      "id": "op-1",
+      "type": "records",
+      "note": "Records what the other instruments play."
+    },
+    {
+      "id": "op-xy",
+      "type": "records",
+      "note": "Records what the other instruments play."
+    },
+    {
+      "id": "ep-2350",
+      "type": "records",
+      "note": "Records what the other instruments play."
+    },
+    {
+      "id": "ep-1320",
+      "type": "records",
+      "note": "Records what the other instruments play."
+    },
+    {
+      "id": "roland-p6",
+      "type": "records",
+      "note": "Records what the other instruments play."
+    },
+    {
+      "id": "intimate-settings",
+      "type": "expresses",
+      "note": "A small recorder that lets recording happen anywhere, including on a bed."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Altar",
+      "url": "/altar/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/altar/ (The Altar), read 2026-12-10"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "the-low-way",
+  "title": "The Low Way",
+  "category": "ideas",
+  "status": "published",
+  "featured": true,
+  "shortDescription": "A living philosophy about darkness, beauty, grace and becoming. A way of moving through the world, not a religion or a rulebook.",
+  "fullDescription": [
+    "The Low Way is Nola Drift’s philosophy. Its centre is simple: darkness does not have to make you cruel, and survival can become something beautiful.",
+    "It is built on twelve tenets, from depth over height to keep choosing the path, and it deliberately questions itself so that it never becomes a cage. Many of the ideas in this Observatory are threads pulled from it."
+  ],
+  "details": [],
+  "tags": [
+    "philosophy",
+    "darkness",
+    "grace",
+    "becoming",
+    "rest",
+    "joy"
+  ],
+  "relationships": [
+    {
+      "id": "darkness-and-beauty",
+      "type": "contains",
+      "note": "Witness the darkness; beauty need not be conventional."
+    },
+    {
+      "id": "grief-and-grace",
+      "type": "contains",
+      "note": "Carry it differently; practice grace."
+    },
+    {
+      "id": "becoming",
+      "type": "contains",
+      "note": "Become without permission; seek without possessing."
+    },
+    {
+      "id": "rest-and-joy",
+      "type": "contains",
+      "note": "Honor rest; let joy be resistance."
+    },
+    {
+      "id": "nonconformity",
+      "type": "contains",
+      "note": "Depth over height; belonging without conformity."
+    },
+    {
+      "id": "creativity-as-ritual",
+      "type": "contains",
+      "note": "Create what you cannot explain."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Low Way",
+      "url": "/the-low-way/"
+    },
+    {
+      "label": "The Field Guide",
+      "url": "/field-guide/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/the-low-way/ (The Low Way), read 2026-12-10",
+    "noladrift.com/drift/ (The Drift landing page), read 2026-12-10"
+  ]
+}

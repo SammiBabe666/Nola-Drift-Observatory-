@@ -1,0 +1,38 @@
+[
+  {
+    "id": "instruments",
+    "label": "Instrument",
+    "plural": "The Instruments",
+    "numeral": "II",
+    "color": "#cfccd8",
+    "symbol": "circle",
+    "description": "The machines, tools and software on the Altar, and what each one does in the making."
+  },
+  {
+    "id": "experiments",
+    "label": "Experiment",
+    "plural": "The Experiments",
+    "numeral": "III",
+    "color": "#8fd3dc",
+    "symbol": "diamond",
+    "description": "A record of exploration: what was tried, why, with what, and what was found. Unfinished experiments are welcome."
+  },
+  {
+    "id": "ideas",
+    "label": "Idea",
+    "plural": "The Ideas",
+    "numeral": "IV",
+    "color": "#b3a6c9",
+    "symbol": "star",
+    "description": "The philosophical and symbolic dimension: threads from The Low Way, the Altar and the Field Guide."
+  },
+  {
+    "id": "archives",
+    "label": "Archive",
+    "plural": "The Archives",
+    "numeral": "V",
+    "color": "#e3d3b0",
+    "symbol": "square",
+    "description": "Preserved knowledge: guides, references, technical discoveries and the places where work is kept."
+  }
+]

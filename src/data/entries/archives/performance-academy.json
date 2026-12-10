@@ -1,0 +1,50 @@
+{
+  "id": "performance-academy",
+  "title": "FX-MIC Performance Academy",
+  "category": "archives",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "Free lessons, timed exercises and setup diagrams for performing with the EP-2350, in any genre.",
+  "fullDescription": [
+    "The Performance Academy is a set of free lessons, timed exercises and setup diagrams for the EP-2350. It is genre-independent by design and teaches people to sound like themselves rather than like Nola Drift.",
+    "It links to the hub’s tools instead of duplicating them."
+  ],
+  "details": [],
+  "tags": [
+    "ep-2350",
+    "lessons",
+    "education",
+    "performance"
+  ],
+  "relationships": [
+    {
+      "id": "ep-2350",
+      "type": "documents",
+      "note": "Teaches performance on the EP-2350."
+    },
+    {
+      "id": "make-it-yours",
+      "type": "expresses",
+      "note": "Teaching people to sound like themselves."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Workshop",
+      "url": "/workshop/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Open the Academy",
+      "url": "https://fx.noladrift.com/academy.html"
+    }
+  ],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "fx.noladrift.com (EP-2350 FX Mic Hub), read 2026-12-10",
+    "noladrift.com/workshop/ (The Workshop), read 2026-12-10",
+    "Stated directly by Nola Drift (project owner) in working sessions, 2026"
+  ]
+}

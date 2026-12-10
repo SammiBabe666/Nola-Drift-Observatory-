@@ -1,0 +1,43 @@
+{
+  "id": "opus-2",
+  "title": "Opus 2",
+  "category": "instruments",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "An alternative OP-1 firmware platform that two of the experimental engines were also built for.",
+  "fullDescription": [
+    "Opus 2 is another firmware platform for the OP-1. Project Erdtree has an Opus 2 build alongside its Hundekraft one, and The Bronze Choir was written for Opus 2 directly.",
+    "Neither Opus build has yet been confirmed on OP-1 hardware, and the Workshop says so plainly."
+  ],
+  "details": [
+    {
+      "label": "Kind",
+      "text": "Software tool (OP-1 firmware platform)"
+    }
+  ],
+  "tags": [
+    "software",
+    "firmware",
+    "op-1",
+    "platform"
+  ],
+  "relationships": [
+    {
+      "id": "op-1",
+      "type": "runs-on",
+      "note": "An alternative firmware platform for the OP-1."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Workshop",
+      "url": "/workshop/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/workshop/ (The Workshop), read 2026-12-10"
+  ]
+}

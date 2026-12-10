@@ -1,0 +1,59 @@
+{
+  "id": "bronze-choir",
+  "title": "The Bronze Choir",
+  "category": "experiments",
+  "status": "in-progress",
+  "featured": false,
+  "shortDescription": "Four bronze bell voices built with real-time modal synthesis, with swinging bell graphics. Stress-tested on a computer; not yet on hardware.",
+  "fullDescription": [
+    "The Bronze Choir models four bronze bells with real-time modal synthesis, and draws them swinging on screen as they ring.",
+    "It passed ten stress tests on a computer. It has not yet been verified on OP-1 hardware, and is documented here as the unfinished experiment it is."
+  ],
+  "details": [
+    {
+      "label": "Explored",
+      "text": "Bell voices from real-time modal synthesis"
+    },
+    {
+      "label": "Tools",
+      "text": "Opus 2"
+    },
+    {
+      "label": "Status",
+      "text": "Ten computer stress tests passed; hardware unverified"
+    },
+    {
+      "label": "License",
+      "text": "GPL-3.0"
+    }
+  ],
+  "tags": [
+    "opus 2 engine",
+    "bells",
+    "modal synthesis"
+  ],
+  "relationships": [
+    {
+      "id": "opus-2",
+      "type": "requires",
+      "note": "Written as an Opus 2 synth engine."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Workshop",
+      "url": "/workshop/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Source on GitHub",
+      "url": "https://github.com/SammiBabe666/The-Bronze-Choir"
+    }
+  ],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/workshop/ (The Workshop), read 2026-12-10"
+  ]
+}

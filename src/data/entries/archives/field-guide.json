@@ -1,0 +1,58 @@
+{
+  "id": "field-guide",
+  "title": "The Nola Drift Field Guide",
+  "category": "archives",
+  "status": "published",
+  "featured": true,
+  "shortDescription": "The reference manual of the Drift: its philosophy, places, symbols and language, free as PDF and EPUB.",
+  "fullDescription": [
+    "The Field Guide is the Drift’s reference manual, in ten chapters running from The Low Way to The Field Guide Is Never Finished. Chapter VI is the Observatory itself.",
+    "It is free to read online or to download as PDF and EPUB."
+  ],
+  "details": [],
+  "tags": [
+    "writing",
+    "reference",
+    "pdf",
+    "epub"
+  ],
+  "relationships": [
+    {
+      "id": "the-low-way",
+      "type": "documents",
+      "note": "Chapter I is The Low Way."
+    },
+    {
+      "id": "tarot-invitation",
+      "type": "documents",
+      "note": "Chapter VII is The Tarot Room."
+    },
+    {
+      "id": "creativity-as-ritual",
+      "type": "documents",
+      "note": "Chapter V is The Altar."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Field Guide",
+      "url": "/field-guide/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "PDF edition",
+      "url": "https://noladrift.com/downloads/Nola-Drift-Field-Guide.pdf"
+    },
+    {
+      "label": "EPUB edition",
+      "url": "https://noladrift.com/downloads/Nola-Drift-Field-Guide.epub"
+    }
+  ],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/field-guide/ (The Nola Drift Field Guide, chapter VI), read 2026-12-10",
+    "noladrift.com/archive/ (The Archive), read 2026-12-10"
+  ]
+}

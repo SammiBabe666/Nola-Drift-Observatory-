@@ -1,0 +1,65 @@
+{
+  "id": "hurdy-gurdy-xy",
+  "title": "Hurdy Gurdy for OP-XY",
+  "category": "experiments",
+  "status": "in-progress",
+  "featured": false,
+  "shortDescription": "A bowed-string engine for the OP-XY with three drones, a buzzing bridge and twelve presets. Tested on a computer; device confirmation pending.",
+  "fullDescription": [
+    "A separate exploration of the hurdy-gurdy, this time as an OP-XY sound engine built with the Open-XY SDK. It has three drones, a buzzing bridge and twelve presets.",
+    "Status, honestly stated: it has been tested on a computer, and confirmation on the device itself is still pending. It is not the same instrument as the Cathedral of the Hollow Saint."
+  ],
+  "details": [
+    {
+      "label": "Explored",
+      "text": "A bowed-string engine with three drones"
+    },
+    {
+      "label": "Tools",
+      "text": "OP-XY, Open-XY SDK"
+    },
+    {
+      "label": "Status",
+      "text": "Tested on computer; device confirmation pending"
+    }
+  ],
+  "tags": [
+    "op-xy engine",
+    "hurdy-gurdy",
+    "drone",
+    "open-xy"
+  ],
+  "relationships": [
+    {
+      "id": "op-xy",
+      "type": "runs-on",
+      "note": "A sound engine for the OP-XY."
+    },
+    {
+      "id": "open-xy",
+      "type": "requires",
+      "note": "Built with the Open-XY SDK."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Workshop",
+      "url": "/workshop/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "label": "Source on GitHub",
+      "url": "https://github.com/SammiBabe666/open-xy-hurdygurdy-fork"
+    },
+    {
+      "label": "Demo video",
+      "url": "https://noladrift.com/video/hurdy-gurdy-demo.mp4"
+    }
+  ],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/workshop/ (The Workshop), read 2026-12-10"
+  ]
+}

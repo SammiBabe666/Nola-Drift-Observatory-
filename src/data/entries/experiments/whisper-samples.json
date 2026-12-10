@@ -1,0 +1,53 @@
+{
+  "id": "whisper-samples",
+  "title": "Whispers and breaths as raw material",
+  "category": "experiments",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "Recording her own whispers and breaths and turning them into the samples behind witch house effects.",
+  "fullDescription": [
+    "Some of the earliest witch house effect packs for the EP-2350 were built on Nola Drift’s own recorded whispers and breaths, used as sample material.",
+    "It is a small technique with a large consequence: the effects carry an actual human presence inside them, not just processing."
+  ],
+  "details": [
+    {
+      "label": "Explored",
+      "text": "The body as a sample source"
+    },
+    {
+      "label": "Tools",
+      "text": "EP-2350"
+    }
+  ],
+  "tags": [
+    "ep-2350",
+    "sampling",
+    "voice",
+    "breath",
+    "witch house"
+  ],
+  "relationships": [
+    {
+      "id": "ep-2350",
+      "type": "runs-on",
+      "note": "The samples live inside EP-2350 effect packs."
+    },
+    {
+      "id": "breath",
+      "type": "expresses",
+      "note": "Breath recorded and kept inside the electronics."
+    }
+  ],
+  "websiteLinks": [],
+  "externalLinks": [
+    {
+      "label": "Witch House FX packs on GitHub",
+      "url": "https://github.com/SammiBabe666/WitchHouseFXforep2350"
+    }
+  ],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "Stated directly by Nola Drift (project owner) in working sessions, 2026"
+  ]
+}

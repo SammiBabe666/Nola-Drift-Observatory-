@@ -1,0 +1,36 @@
+{
+  "id": "nonconformity",
+  "title": "Nonconformity",
+  "category": "ideas",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "Depth over height. Belonging should never require conformity.",
+  "fullDescription": [
+    "The first tenet of the Low Way is depth over height: substance over status. Its social philosophy adds that belonging should not require conformity."
+  ],
+  "details": [],
+  "tags": [
+    "the low way",
+    "belonging",
+    "depth"
+  ],
+  "relationships": [
+    {
+      "id": "small-machines",
+      "type": "shares-technique",
+      "note": "Choosing small, limited machines over the expected studio is its own quiet refusal."
+    }
+  ],
+  "websiteLinks": [
+    {
+      "label": "The Low Way",
+      "url": "/the-low-way/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/the-low-way/ (The Low Way), read 2026-12-10"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "breath",
+  "title": "Breath keeps the machines warm",
+  "category": "ideas",
+  "status": "published",
+  "featured": false,
+  "shortDescription": "Breath, as an acoustic element, keeps the electronics from feeling cold.",
+  "fullDescription": [
+    "Electronic sound can feel cold. The Altar’s answer is breath: whistles, flutes, an ocarina and the human voice bring acoustic air into the machines."
+  ],
+  "details": [],
+  "tags": [
+    "altar",
+    "breath",
+    "acoustic"
+  ],
+  "relationships": [],
+  "websiteLinks": [
+    {
+      "label": "The Altar",
+      "url": "/altar/"
+    }
+  ],
+  "externalLinks": [],
+  "image": null,
+  "dateUpdated": "2026-12-10",
+  "sourceNotes": [
+    "noladrift.com/altar/ (The Altar), read 2026-12-10"
+  ]
+}
