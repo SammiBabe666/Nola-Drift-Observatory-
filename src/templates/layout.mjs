@@ -53,8 +53,30 @@ function navHtml() {
   }).join('\n        ');
 }
 
-export function page({ title, description, path, body, assets, standalone, bodyClass = '', extraHead = '' }) {
+const SHARE_IMAGE = `${SITE}/images/og-nola-drift.jpg`;
+const SHARE_ALT = 'The Nola Drift blackletter wordmark, Nola above drift, in distressed black letters on white';
+
+// Descriptions must be 50–300 characters on noladrift.com; short ones get a closing phrase.
+export function fitDescription(d) {
+  let out = String(d || '').trim();
+  if (out.length < 50) out = `${out} Part of the Observatory, a living map of Nola Drift.`;
+  return out.length > 300 ? out.slice(0, 297).replace(/\s+\S*$/, '') + '…' : out;
+}
+
+function structuredData(title, desc, path, trail) {
+  const url = SITE + path;
+  const graph = [{ '@type': 'WebPage', '@id': url + '#page', url, name: title, description: desc, inLanguage: 'en',
+    isPartOf: { '@type': 'WebSite', '@id': SITE + '/#page', name: 'Nola Drift', url: SITE + '/' } }];
+  if (trail && trail.length) {
+    graph.push({ '@type': 'BreadcrumbList', itemListElement: [{ name: 'Nola Drift', path: '/' }, ...trail]
+      .map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: x.name, item: SITE + x.path })) });
+  }
+  return JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
+}
+
+export function page({ title, description, path, body, assets, standalone, bodyClass = '', extraHead = '', trail = [] }) {
   const fullTitle = title === 'The Observatory' ? 'The Observatory · A Living Map of Nola Drift' : `${title} · The Observatory · Nola Drift`;
+  description = fitDescription(description);
   return `<!doctype html>
 <html lang="en" class="no-js">
 <head>
@@ -70,7 +92,18 @@ export function page({ title, description, path, body, assets, standalone, bodyC
   <meta property="og:title" content="${esc(fullTitle)}">
   <meta property="og:description" content="${esc(description)}">
   <meta property="og:url" content="${SITE}${path}">
-  <meta name="twitter:card" content="summary">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="${SHARE_IMAGE}">
+  <meta property="og:image:secure_url" content="${SHARE_IMAGE}">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="${SHARE_ALT}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="${esc(fullTitle)}">
+  <meta name="twitter:description" content="${esc(description)}">
+  <meta name="twitter:image" content="${SHARE_IMAGE}">
+  <meta name="twitter:image:alt" content="${SHARE_ALT}">
+  <script type="application/ld+json">${structuredData(fullTitle, description, path, trail)}</script>
   <script>document.documentElement.classList.replace('no-js','js')</script>
   ${standalone ? '' : '<link rel="stylesheet" href="/css/site.css">'}
   <link rel="stylesheet" href="${assets.css}">

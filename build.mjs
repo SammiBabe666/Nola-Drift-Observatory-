@@ -8,13 +8,25 @@ import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import { ROOT, BASE, loadAll, buildGraph, clientPayload } from './src/lib/data.mjs';
 import { validate } from './src/validation/validate.mjs';
-import { page, useSiteNav } from './src/templates/layout.mjs';
+import { page, useSiteNav, fitDescription } from './src/templates/layout.mjs';
 import { pathToFileURL } from 'node:url';
 import { resolve } from 'node:path';
 import { homePage, categoryPage, entryPage, connectionsPage } from './src/templates/pages.mjs';
 
 const standalone = process.argv.includes('--standalone');
-const siteData = (process.argv.find((a) => a.startsWith('--site-data=')) || '').split('=')[1];
+const arg = (name) => (process.argv.find((a) => a.startsWith(`--${name}=`)) || '').slice(name.length + 3);
+const siteData = arg('site-data');
+// --site-root=…/NolaDrift.com: wrap every page in the main site's own layout (its head, logo
+// header, menu, footer, fonts and site.js), so Observatory pages are native noladrift.com pages.
+const siteRoot = arg('site-root');
+let siteLayout = null;
+if (siteRoot) {
+  const lib = await import(pathToFileURL(resolve(siteRoot, 'src', 'lib.mjs')).href);
+  lib.env.base = '/';
+  lib.env.siteUrl = 'https://noladrift.com';
+  siteLayout = lib.layout;
+  console.log(`Using the main site's layout from ${siteRoot}`);
+}
 if (siteData) {
   const mod = await import(pathToFileURL(resolve(siteData)).href);
   useSiteNav(mod.nav);
@@ -56,25 +68,39 @@ const pages = [];
 const emit = (path, opts) => {
   const dir = join(OUT_ROOT, path);
   mkdirSync(dir, { recursive: true });
-  writeFileSync(join(dir, 'index.html'), page({ ...opts, path, assets, standalone }));
+  const html = siteLayout
+    ? siteLayout({
+      path,
+      title: opts.title === 'The Observatory' ? 'The Observatory' : `${opts.title} · The Observatory`,
+      ogTitle: opts.title === 'The Observatory' ? 'The Observatory · A Living Map of Nola Drift' : undefined,
+      crumb: opts.title,
+      description: fitDescription(opts.description),
+      bodyClass: `obs ${opts.bodyClass || ''}`.trim(),
+      head: `<link rel="stylesheet" href="${assets.css}">\n<link rel="preload" href="${assets.data}" as="fetch" crossorigin>\n${opts.extraHead || ''}`,
+      body: opts.body,
+      scripts: `<script src="${assets.js}" defer></script>`,
+    })
+    : page({ ...opts, path, assets, standalone });
+  writeFileSync(join(dir, 'index.html'), html);
   pages.push(path);
 };
 
 emit(BASE, {
   title: 'The Observatory',
   description: 'A living map of the creative world of Nola Drift: instruments, experiments, ideas and archives, and the documented threads between them.',
-  body: homePage(graph), bodyClass: 'obs-home',
+  body: homePage(graph), bodyClass: 'obs-home', trail: [{ name: 'The Observatory', path: BASE }],
   extraHead: `<meta name="obs-data" content="${assets.data}">`,
 });
 for (const cat of graph.categories) {
-  emit(`${BASE}${cat.id}/`, { title: cat.plural, description: cat.description, body: categoryPage(graph, cat), extraHead: `<meta name="obs-data" content="${assets.data}">` });
+  emit(`${BASE}${cat.id}/`, { title: cat.plural, description: cat.description, body: categoryPage(graph, cat), trail: [{ name: 'The Observatory', path: BASE }, { name: cat.plural, path: `${BASE}${cat.id}/` }], extraHead: `<meta name="obs-data" content="${assets.data}">` });
 }
 for (const n of graph.nodes) {
-  emit(n.url, { title: n.title, description: n.shortDescription, body: entryPage(graph, n), bodyClass: 'obs-entry-page', extraHead: `<meta name="obs-data" content="${assets.data}">` });
+  const cat = graph.categories.find((c) => c.id === n.category);
+  emit(n.url, { title: n.title, description: n.shortDescription, body: entryPage(graph, n), trail: [{ name: 'The Observatory', path: BASE }, { name: cat.plural, path: `${BASE}${cat.id}/` }, { name: n.title, path: n.url }], bodyClass: 'obs-entry-page', extraHead: `<meta name="obs-data" content="${assets.data}">` });
 }
 emit(`${BASE}connections/`, {
   title: 'The Connections', description: 'Every documented thread across the Observatory, and the reason it exists.',
-  body: connectionsPage(graph), extraHead: `<meta name="obs-data" content="${assets.data}">`,
+  body: connectionsPage(graph), trail: [{ name: 'The Observatory', path: BASE }, { name: 'The Connections', path: `${BASE}connections/` }], extraHead: `<meta name="obs-data" content="${assets.data}">`,
 });
 
 // A list of every route, used by tests and by the main site's sync script.

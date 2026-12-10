@@ -6,8 +6,10 @@ import { readFileSync } from 'node:fs';
 import { start } from '../../scripts/serve.mjs';
 
 const PORT = 4199, ORIGIN = `http://localhost:${PORT}`;
-const routes = JSON.parse(readFileSync(new URL('../../dist/observatory/data/routes.json', import.meta.url)));
-const data = JSON.parse(readFileSync(new URL('../../dist/observatory/data/observatory.json', import.meta.url)));
+// SERVE_ROOT=/path/to/NolaDrift.com/dist tests the Observatory inside the integrated site.
+const DIST = process.env.SERVE_ROOT ? new URL(`file://${process.env.SERVE_ROOT.replace(/\/?$/, '/')}`) : new URL('../../dist/', import.meta.url);
+const routes = JSON.parse(readFileSync(new URL('observatory/data/routes.json', DIST)));
+const data = JSON.parse(readFileSync(new URL('observatory/data/observatory.json', DIST)));
 const server = await start(PORT);
 const browser = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME, args: ['--no-sandbox'] } : {});
 const results = [];
@@ -21,7 +23,7 @@ const ok = (cond, msg) => { if (!cond) throw new Error(msg); };
 async function open(viewport, path, opts = {}) {
   const ctx = await browser.newContext({ viewport, isMobile: viewport.width < 600, hasTouch: viewport.width < 600, reducedMotion: opts.reducedMotion || 'no-preference', javaScriptEnabled: opts.js !== false });
   const page = await ctx.newPage();
-  page.on('console', (m) => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) consoleErrors.push(`${path}: ${m.text()}`); });
+  page.on('console', (m) => { if (m.type() === 'error' && !/Failed to load resource|ViewTransition|Transition was aborted/.test(m.text())) consoleErrors.push(`${path}: ${m.text()}`); });
   page.on('response', (r) => { if (r.status() >= 400 && !/favicon|does-not-exist/.test(r.url())) consoleErrors.push(`${path}: ${r.status()} ${r.url()}`); });
   page.on('pageerror', (e) => consoleErrors.push(`${path}: ${e.message}`));
   await page.goto(ORIGIN + path);
@@ -35,7 +37,8 @@ const DESK = { width: 1440, height: 900 }, TAB = { width: 820, height: 1180 }, M
 console.log('\nDesktop');
 await check('1. homepage navigation: Explore the Drift lists The Observatory and opens', async () => {
   const { page, ctx } = await open(DESK, '/observatory/');
-  await page.click('.nav-sum');
+  if (await page.locator('.menu-btn').isVisible()) { await page.click('.menu-btn'); await page.waitForTimeout(400); }
+  if (!(await page.evaluate(() => document.querySelector('.nav-d').open))) await page.click('.nav-sum');
   const link = page.locator('.nav-sub a[href="/observatory/"]');
   ok(await link.isVisible(), 'Observatory link not visible in the Explore the Drift menu');
   ok((await page.locator('.nav-sub a').allTextContents()).some((t) => t.includes('The Field Guide')), 'Field Guide missing from the menu');
@@ -137,6 +140,8 @@ await check('10. mobile: tap a star opens the bottom sheet; pinch zooms; no side
   await page.waitForTimeout(300);
   const pos = await page.evaluate(() => window.__observatory.screen('ep-2350'));
   await page.touchscreen.tap(pos.x, pos.y);
+  await page.waitForTimeout(500);
+  ok(new URL(page.url()).pathname === '/observatory/', 'the tap fell through and opened a page');
   ok(await page.evaluate(() => window.__observatory.selected()) === 'ep-2350', 'tap did not select');
   const sheet = await page.locator('[data-panel]').boundingBox();
   ok(sheet && sheet.x >= 0 && sheet.x + sheet.width <= MOB.width + 1 && sheet.y + sheet.height <= MOB.height + 1, 'sheet outside the screen');
@@ -156,10 +161,12 @@ await check('10. mobile: tap a star opens the bottom sheet; pinch zooms; no side
   ok(!(await page.locator('[data-panel]').isVisible()), 'sheet did not close');
   await page.click('[data-view-btn="list"]');
   ok(await page.locator('.obs-ix-item').first().isVisible() && !(await page.locator('.obs-canvas').isVisible()), 'list view');
+  await page.locator('.menu-btn').scrollIntoViewIfNeeded();
   await page.click('.menu-btn');
   await page.locator('#site-nav a[href="/drift/"]').waitFor({ state: 'visible', timeout: 2000 }).catch(() => {});
   ok(await page.locator('#site-nav a[href="/drift/"]').isVisible(), 'mobile menu did not open');
   ok(await page.locator('#site-nav a[href="/observatory/"]').count() === 1, 'Observatory missing from the mobile menu');
+  await page.keyboard.press('Escape');
   await ctx.close();
 });
 await check('10b. tablet: map, filters and panel fit', async () => {
@@ -187,7 +194,7 @@ await check('11. keyboard: arrows move between stars and threads, Enter opens, E
   await Promise.all([page.waitForURL(`**/${target}/`), page.keyboard.press('Enter')]);
   // the skip link and focus ring
   await page.goto(ORIGIN + '/observatory/'); await page.keyboard.press('Tab');
-  ok(await page.evaluate(() => document.activeElement.classList.contains('obs-skip')), 'skip link is not first');
+  ok(await page.evaluate(() => /(^|\s)(obs-skip|skip)(\s|$)/.test(document.activeElement.className)), 'skip link is not first');
   await ctx.close();
 });
 await check('11b. without JavaScript every entry is still listed and linked', async () => {

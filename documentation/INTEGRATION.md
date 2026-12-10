@@ -3,9 +3,8 @@
 The Observatory is built here and published at **noladrift.com/observatory/** by the main site
 (repository `SammiBabe666/NolaDrift.com`, GitHub Pages, built by `build.mjs`).
 
-> **Status:** these steps have not been applied to NolaDrift.com yet. The Observatory repository
-> is complete and tested, but noladrift.com does not have an `/observatory/` page until the steps
-> below are done in the main site's repository.
+> **Status:** done. These steps were applied to NolaDrift.com on 10 December 2026. The section
+> below records what was changed, and how to repeat or update it.
 
 ## What the main site gets
 
@@ -50,7 +49,7 @@ Place the snippet from `integration/homepage-link.html` under the two doors on t
 # once: clone the Observatory next to NolaDrift.com
 git clone https://github.com/SammiBabe666/Nola-Drift-Observatory-.git ../Nola-Drift-Observatory-
 
-npm run sync-observatory   # builds it with the site's own nav, copies it to public/observatory/
+npm run sync-observatory   # builds it through the site's own layout, copies it to public/observatory/
 npm run build              # the site's normal build (public/ is published as-is)
 npm run check
 npm run preview            # open /observatory/
@@ -93,8 +92,11 @@ These help visitors find the map from the pages it draws on. Each one is a singl
 
 ## How the pages fit the site
 
-- Pages link `/css/site.css` first, so they get the site's fonts, masthead and buttons, and then
-  `/observatory/assets/observatory.css`.
-- The masthead is built from the site's own `nav` (passed by the sync script), so a menu change on
-  the main site appears on the Observatory the next time it is synced.
-- Canonical URLs, Open Graph tags, `theme-color` `#09080c` and the dark colour scheme match the site.
+- The sync script builds with `--site-root`, which wraps every Observatory page in the main site's
+  own `layout()` from `src/lib.mjs`: the same head tags, sharing image, structured data, logo
+  header, menu, footer, fonts and `site.js`. A change to the site's layout or menu reaches the
+  Observatory the next time it is synced.
+- The main site's build also lists every Observatory page in `sitemap.xml`, read from
+  `public/observatory/data/routes.json`.
+- Tested together: the site's own `npm test` (103 pages) and `browser-check`, plus this repo's
+  browser tests run against the integrated build (`SERVE_ROOT=…/NolaDrift.com/dist npm run test:e2e`).

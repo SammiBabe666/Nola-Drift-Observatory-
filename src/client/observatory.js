@@ -138,6 +138,11 @@
     if (!list.length) list = nodes;
     var minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
     list.forEach(function (n) { minX = Math.min(minX, n.x); maxX = Math.max(maxX, n.x); minY = Math.min(minY, n.y); maxY = Math.max(maxY, n.y); });
+    if (!ids) Object.keys(cats).forEach(function (id) { // keep the region names in view too
+      var c = cats[id]; if (!active[id] || c.lx == null) return;
+      var half = c.plural.length * 5.5;
+      minX = Math.min(minX, c.lx - half); maxX = Math.max(maxX, c.lx + half); minY = Math.min(minY, c.ly - 10); maxY = Math.max(maxY, c.ly + 10);
+    });
     var cover = panelCovers(), coverY = sheetCovers(), pad = isSheet() ? 34 : 70; // screen pixels
     var usableW = Math.max(120, W - cover - pad * 2), usableH = Math.max(100, H - coverY - pad * 2 - 24);
     var k = Math.min(usableW / Math.max(1, maxX - minX), usableH / Math.max(1, maxY - minY));
@@ -345,7 +350,10 @@
   });
 
   /* ── pointer: pan, tap, pinch, hover ── */
-  var pointers = new Map(), drag = null, pinch = null;
+  var pointers = new Map(), drag = null, pinch = null, swallowClicksUntil = 0;
+  document.addEventListener('click', function (e) {
+    if (performance.now() < swallowClicksUntil && panel.contains(e.target)) { e.preventDefault(); e.stopPropagation(); }
+  }, true);
   function loc(e) { var r = canvas.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; }
   canvas.addEventListener('pointerdown', function (e) {
     try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* synthetic or already-released pointer */ }
@@ -385,6 +393,8 @@
     if (pointers.size < 2) pinch = null;
     if (wasTap && e.type === 'pointerup') {
       var Lt = loc(e), n = hit(Lt.x, Lt.y, e.pointerType !== 'mouse');
+      // a tap's follow-up click would land on the sheet that just opened under the finger
+      if (e.pointerType !== 'mouse') swallowClicksUntil = performance.now() + 450;
       if (n) select(n); else if (selected) select(null, { keepView: true });
     }
     if (!pointers.size) { drag = null; canvas.classList.remove('is-dragging'); }

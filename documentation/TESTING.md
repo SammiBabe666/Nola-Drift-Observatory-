@@ -51,9 +51,21 @@ Visual checks were made from screenshots at 1440, 1280, 820 and 390 pixels wide:
 constellation (whole map and focused), panel and bottom sheet, list view, category page, entry
 page, Connections page and the mobile menu.
 
+### Inside NolaDrift.com
+
+The same 18 browser checks also pass against the integrated site, with its real layout, `site.css`,
+fonts and `site.js`:
+
+```bash
+SERVE_ROOT=/path/to/NolaDrift.com/dist npm run test:e2e
+```
+
+Testing inside the site found a real bug, which is now fixed and covered by a check: on phones, the
+click that follows a tap landed on the bottom sheet's "Open the full entry" button as soon as the
+sheet opened, jumping straight to the entry. The main site's own checks (`npm test`, 103 pages)
+and browser check (77 pages at 3 widths) pass as well.
+
 ## Not tested here
 
-- The integrated build inside NolaDrift.com, with the site's own `site.css` and fonts. That needs
-  the steps in [INTEGRATION.md](INTEGRATION.md). Run the browser tests again after integrating.
 - Safari and Firefox engines. The code uses only standard Pointer Events, Canvas 2D and
   ResizeObserver. Checking on an iPhone after deploying is recommended.
