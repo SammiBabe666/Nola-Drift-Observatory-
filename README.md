@@ -106,6 +106,13 @@ documentation/            architecture, adding entries, relationships, design sy
 - [Integration with NolaDrift.com](documentation/INTEGRATION.md)
 - [Testing](documentation/TESTING.md)
 
+## Google Tag Manager (required)
+
+Every Observatory page must include the Nola Drift Google Tag Manager container `GTM-NVW5WT8J`.
+When built from NolaDrift.com (`npm run sync-observatory`), the site's own layout adds it. The
+fallback production build adds the same tags from `src/templates/layout.mjs`, and standalone
+previews leave them out so local testing sends nothing. `npm test` checks it.
+
 ## Editorial rules
 
 1. The Observatory belongs to Nola Drift and only records what can be verified.
