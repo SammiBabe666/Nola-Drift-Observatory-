@@ -12,7 +12,15 @@ export const SITE = 'https://noladrift.com';
 // so local testing never sends data. Official snippet: script high in <head>, noscript right
 // after <body>.
 export const GTM_ID = 'GTM-NVW5WT8J';
-export const gtmHead = (id = GTM_ID) => `<!-- Google Tag Manager -->
+// Consent defaults (Google Consent Mode v2), identical to NolaDrift.com's: they must run before
+// GTM. The banner itself is the main site's /js/consent.js.
+export const CONSENT_DEFAULTS = `<!-- Consent defaults: must run before Google Tag Manager (see /js/consent.js) -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500,region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});
+gtag('consent','default',{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'});
+(function(m){if(m){var v=m[1];gtag('consent','update',{analytics_storage:v,ad_storage:v,ad_user_data:v,ad_personalization:v});}})(document.cookie.match(/(?:^|;\\s*)nd_consent=(granted|denied)/));</script>`;
+export const gtmHead = (id = GTM_ID) => `${CONSENT_DEFAULTS}
+<!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
@@ -145,9 +153,11 @@ ${body}
   </main>
   <footer class="obs-footer">
     <p class="obs-footer-line">The Observatory is part of <a href="/">Nola Drift</a> · The Static Oracle · Cincinnati, Ohio</p>
+    <p class="obs-footer-line"><a href="#" data-consent-open>privacy choices</a></p>
     <p class="obs-footer-line obs-dim">Every star here is documented. Imagination is welcome; it never passes as fact.</p>
   </footer>
   <script src="${assets.js}" defer></script>
+  ${standalone ? '' : '<script src="/js/consent.js" data-theme="dark" defer></script>'}
 </body>
 </html>
 `;

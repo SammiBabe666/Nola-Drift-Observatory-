@@ -12,9 +12,11 @@ test('production pages carry the Nola Drift GTM container once, in the official 
   assert.equal((html.match(/ns\.html\?id=GTM-NVW5WT8J/g) || []).length, 1);
   assert.ok(html.indexOf("'dataLayer','GTM-NVW5WT8J'") < html.indexOf('</head>'), 'script in <head>');
   assert.match(html, /<body[^>]*>\s*<!-- Google Tag Manager \(noscript\) -->\s*<noscript><iframe src="https:\/\/www\.googletagmanager\.com\/ns\.html\?id=GTM-NVW5WT8J"/);
-  assert.doesNotMatch(html, /gtag\(|G-[A-Z0-9]{6,}/);
+  assert.doesNotMatch(html, /gtag\/js|gtag\('config'|G-[A-Z0-9]{6,}/);
+  assert.ok(html.indexOf("gtag('consent','default'") < html.indexOf("'dataLayer','GTM-NVW5WT8J'"), 'consent defaults before GTM');
+  assert.match(html, /<script src="\/js\/consent\.js"/);
 });
 
 test('standalone previews send nothing to Google', () => {
-  assert.doesNotMatch(render(true), /googletagmanager/);
+  assert.doesNotMatch(render(true), /googletagmanager|consent\.js/);
 });
