@@ -123,3 +123,7 @@ previews leave them out so local testing sends nothing. `npm test` checks it.
 5. Imagination is welcome. It never passes as fact.
 
 © Nola Drift. All rights reserved unless a linked project states its own license.
+
+## Compliance
+
+Self-audited for intellectual property, licensing and trademark issues on 14 December 2026: see [COMPLIANCE_AUDIT.md](COMPLIANCE_AUDIT.md).
